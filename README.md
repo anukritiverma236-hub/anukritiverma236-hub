@@ -39,4 +39,4 @@ Git, GitHub, VS Code, Postman, Docker, Vercel
 ## Connect With Me
 
 - **GitHub:** [@anukritiverma236-hub](https://github.com/anukritiverma236-hub)
-- **LinkedIn:** [(https://www.linkedin.com/in/anukriti-verma-b3177a376/)](YOUR_LINKEDIN_URL)
+- **LinkedIn:** [(anukriti-verma-b3177a376/)](https://www.linkedin.com/in/anukriti-verma-b3177a376/)
