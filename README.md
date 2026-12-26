@@ -1,41 +1,36 @@
 # Hi, I'm Anukriti Verma 👋
 
-I'm a Computer Science undergraduate at Manipal University Jaipur, interested in software development, machine learning and the intersection of technology and finance.
+Computer Science and Engineering undergraduate at Manipal University Jaipur, interested in software development, machine learning and the intersection of technology and finance.
 
 ## About Me
 
 - 🎓 B.Tech in Computer Science and Engineering.
-- 💻 Interested in Full-Stack Development and Machine Learning.
-- 📊 Exploring applications of technology in big tech & financial markets.
-- 🌱 Continuously learning and building projects across software development and machine learning.
+- 💻 Interested in full-stack development and machine learning.
+- 📈 Exploring technology-driven applications in finance and financial markets.
+- 🌱 Always learning, building and exploring new ideas.
 
 ## Technical Skills
 
-**Programming Languages:**  
-Python, C, C++, Java, JavaScript, SQL
+**Languages:** Python, C, C++, Java, JavaScript, SQL
 
-**Machine Learning:**  
-Supervised Learning, Unsupervised Learning, Regression, Classification, Clustering, Feature Engineering, Model Evaluation
+**Development:** React.js, Node.js, Express.js, Next.js, Tailwind CSS, FastAPI, REST APIs
 
-**ML Algorithms:**  
-Linear Regression, Logistic Regression, Decision Trees, Random Forest, KNN, SVM, K-Means, XGBoost
+**Machine Learning:** NumPy, Pandas, Scikit-learn, Matplotlib, Seaborn, XGBoost
 
-**Libraries & Frameworks:**  
-NumPy, Pandas, Scikit-learn, Matplotlib, Seaborn
+**Databases:** MongoDB, PostgreSQL, MySQL
 
-**Full-Stack Development:**  
-HTML, CSS, React.js, Next.js, Node.js, Express.js, Tailwind CSS, FastAPI, REST APIs, Prisma ORM, JWT Authentication
+**Tools:** Git, GitHub, VS Code, Postman, Docker, Vercel
 
-**Databases:**  
-MySQL, PostgreSQL, MongoDB
+## Featured Project
 
-**Tools & Deployment:**  
-Git, GitHub, VS Code, Postman, Docker, Vercel
+### [PingList — Personal Productivity Application](https://github.com/anukritiverma236-hub/PingList)
 
-## Featured Projects
+A full-stack productivity application built with the MERN stack to manage tasks, routines, habits, notes and personal productivity.
 
-- **[Java Expense Tracker](https://github.com/anukritiverma236-hub/Expense-Tracker-Java)** – A desktop-based expense tracking application developed using Java Swing, featuring expense management, categorisation and spending summaries.
+**Tech Stack:** React.js, Vite, Tailwind CSS, Node.js, Express.js, MongoDB.
 
-## Connect With Me
+[Live Demo](https://ping-list.vercel.app/) · [Source Code](https://github.com/anukritiverma236-hub/PingList)
 
-- **LinkedIn:** [(anukriti-verma-b3177a376/)](https://www.linkedin.com/in/anukriti-verma-b3177a376/)
+## Connect
+
+- **LinkedIn:** [Anukriti Verma](https://www.linkedin.com/in/anukriti-verma-b3177a376/)
